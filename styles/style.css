@@ -1,3 +1,9 @@
+
+.card-main-buttons button{
+    width: 182.33px;
+    height: 40px;
+}
+
 .banner-liner{
     background: linear-gradient(90.00deg, rgba(1.251827359199524, 49.64006805419922, 34.606834411621094, 1),rgba(0, 103, 71, 1) 50%,rgba(1, 50, 35, 1) 100%);;
 }
@@ -24,11 +30,13 @@
 }
 
 
+
 .card{
     box-shadow: 
     -1px 1px 5px rgba(128, 128, 128, 0.1),  
      1px 1px 5px rgba(128, 128, 128, 0.1),  
      0px 1px 5px rgba(128, 128, 128, 0.1);   
+     height: 360px;
 };
 
 
@@ -51,7 +59,7 @@
 
     .nav{
         width: 100vw;
-        height: 50px;
+        height:100%;
     }
 
     .nav-img{
@@ -70,6 +78,11 @@
         padding-right: 10px;
         gap: 5px;
         margin-left: 10px;
+        display: flex;
+        justify-content: end;
+        flex-wrap: wrap;
+        margin-top: 10px;
+        margin-bottom: 10px;
     }
 
     .heart-count{
@@ -100,10 +113,79 @@
         font-size: 10px;
         gap: 4px
     }
+    .main-banner{
+        height: 200px;
+    }
 
     .main-banner-logo{
         width: 50px;
         height: 50px;
     }
 
+    .banner-heading{
+        font-size: 20px;
+    }
+    .banner-dis{
+        font-size: 10px;
+    }
+    .card-main-right{
+        margin-top: 30px;
+        font-size: 15px;
+        width: 90vw;
+    }
+
+    .card-main-secrion{
+         grid-template-columns: repeat(1, 90vw);
+         justify-content: center;
+        
+    }
+    .main-section{
+        display: block;
+        width: 100vw;
+        justify-self: center;
+        
+    }
+    .card-main-buttons button{
+        width: 183px;
+        justify-self: center;
+        
+        
+    }
+    /* .card{
+        justify-self: center;
+    } */
+
+    /* .card-main-buttons{
+        width: 100%;
+    } */
+
+    
+
+    
+
+}
+
+
+@media (max-width: 414px) {
+    .card-main-buttons button{
+        width: 110px;
+        justify-self: center;
+        
+    }
+    .card-main-buttons{
+        gap: 30px;
+        justify-content: center;
+    }
+    .card{
+        width: 97vw;
+        justify-self: center;
+    }
+
+    .card-main-right-inside{
+        max-width: 250px;
+        font-size: 15px;
+    }
+    .last-button{
+        width: 100px;
+    }
 }
