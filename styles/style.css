@@ -8,7 +8,7 @@
     
 }
 
-button:active{
+.btn1:active{
     transition: 0.1s ease;
     background-color: gray;
 }
@@ -31,3 +31,79 @@ button:active{
      0px 1px 5px rgba(128, 128, 128, 0.1);   
 };
 
+
+.hide{
+    display: none;
+    visibility: hidden;
+}
+
+
+
+
+
+
+
+
+
+
+
+@media (max-width: 640px) {
+
+    .nav{
+        width: 100vw;
+        height: 50px;
+    }
+
+    .nav-img{
+        width: 25px;
+        height: 25px;
+    }
+    .nav-left-text{
+        font-size: 10px;
+
+    }
+
+    .nav-left {
+        padding-left: 10px;
+  }
+    .nav-right{
+        padding-right: 10px;
+        gap: 5px;
+        margin-left: 10px;
+    }
+
+    .heart-count{
+        width: 45px;
+        height: 25px;
+        padding: 2px;
+        font-size: 13px;
+        gap: 4px
+    }
+    .heart-png{
+        width: 15px;
+        height: 15px;
+    }
+    .coin-counter{
+        width: 45px;
+        height: 25px;
+        font-size: 13px;
+        gap: 4px;
+    }
+    .coin-png{
+        width: 15px;
+        height: 15px;
+    }
+    .copy-counter{
+        width: 45px;
+        height: 25px;
+        padding: 2px;
+        font-size: 10px;
+        gap: 4px
+    }
+
+    .main-banner-logo{
+        width: 50px;
+        height: 50px;
+    }
+
+}
